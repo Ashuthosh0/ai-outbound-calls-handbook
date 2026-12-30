@@ -1,0 +1,3 @@
+person_ref,number_e164,full_name,allowed_topics,allowed_channels,agreement_type,text_version,page_url,agreed_at_utc,proof_ref,local_time_zone,state_region,withdrawn_at_utc,withdrawn_via
+SAMPLE-1,+15555550123,Alex Sample,quote_follow_up,ai_voice;sms,written,web-form-v4,/get-a-quote,2026-11-03T14:05:22Z,submission-88121,America/New_York,US-FL,,
+SAMPLE-2,+15555550188,Kim Sample,quote_follow_up;marketing,ai_voice,written,web-form-v4,/get-a-quote,2026-10-19T09:40:03Z,submission-87002,America/Chicago,US-TX,2026-11-01T16:12:45Z,asked us to stop during call c_5521
